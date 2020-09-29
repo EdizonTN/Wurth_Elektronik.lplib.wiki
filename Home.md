@@ -14,4 +14,4 @@
 That's all folks...
 
 
-Feel free to [add a comment, bug alert or enhancement idea](../../issues)
+Feel free to [add a comment, bug alert or enhancement idea](../issues)
